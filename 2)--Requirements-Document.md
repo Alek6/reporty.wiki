@@ -19,11 +19,11 @@ The system has to allow the following operations:
 
 ## 2.2 SYSTEM REQUIREMENTS
 
-2.2.1 The `reporty` software system has to carry about the user's PRIVACY and the complete control of the data shared with the PUBLIC.
-2.2.2 The software will have an authentication system (QR Code, special tokens, 2FA).
-2.2.3 Once the User/Employee is logged in the reporty system, the login & logout time and date are registered.
+#### 2.2.1 The `reporty` software system has to carry about the user's PRIVACY and the complete control of the data shared with the PUBLIC.
+#### 2.2.2 The software will have an authentication system (QR Code, special tokens, 2FA).
+#### 2.2.3 Once the User/Employee is logged in the reporty system, the login & logout time and date are registered.
 
-2.2.4 The hardware system of the User/Employee has to satisfy the minimal requirements to guarantee an appropriate work-process:
+#### 2.2.4 The hardware system of the User/Employee has to satisfy the minimal requirements to guarantee an appropriate work-process:
 - stable WiFi connectivity
 - enable/disable notifications
 - hardware/software OS requirements
