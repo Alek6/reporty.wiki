@@ -8,5 +8,5 @@ Feel free to search any sections around!
 
 # TABLE OF CONTENTS
 
-1. [SUMMARY DESCRIPTION](https://github.com/Alek6/reporty/wiki/1)-Summary-Description)
+1. [SUMMARY DESCRIPTION](https://github.com/Alek6/reporty/wiki/1-Summary-Description)
 2. [REQUIREMENTS DOCUMENT](#)
