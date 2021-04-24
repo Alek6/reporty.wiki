@@ -10,3 +10,4 @@ Feel free to search any sections around!
 
 1. [SUMMARY DESCRIPTION](https://github.com/Alek6/reporty/wiki/1-Summary-Description)
 2. [REQUIREMENTS DOCUMENT](https://github.com/Alek6/reporty/wiki/2-Requirements-Document)
+3. [DESIGN AND IMPLEMENTATION](https://github.com/Alek6/reporty/wiki/3-Design-and-Implementation)
