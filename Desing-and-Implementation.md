@@ -3,4 +3,5 @@ Here I gonna define the Use Cases, the Stories about how to use the system, a Cl
 
 ## 1) Use Cases
 
-### 1. User Authentication
+### 1. Authentication
+![Authentication System - Use Case Diagram](https://github.com/Alek6/reporty/blob/doc/doc/D00_Reporty_Use-Case-Diagram.png)
